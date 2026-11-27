@@ -4,7 +4,7 @@ An item is checked only when it is done and verified. [Italiano](ROADMAP.it.md)
 
 ## Phase 0 – Foundations
 - [x] Name, logo, wordmark, 4K wallpapers, icon and boot animation
-- [x] License (BSD-2-Clause) for the original code
+- [x] License (GNU GPL v3) for the original code
 - [x] Base: Debian 13 "trixie", amd64
 - [x] Desktop: XFCE
 

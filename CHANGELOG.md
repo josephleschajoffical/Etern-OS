@@ -18,4 +18,4 @@ Formato basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/).
 - Strumenti di sicurezza: `nmap`, `tcpdump`, `lynis`, `rkhunter`, `chkrootkit`, `clamav`, `keepassxc`
 - Marchio: logo (scudo con la E), scritta, sfondi 4K, icona, animazione di avvio e schermata Plymouth
 - Documentazione (`docs/`), `release/`, `tests/check.sh`, `tools/verify-iso.sh`
-- Licenza BSD a 2 clausole per il codice originale
+- Licenza GNU GPL v3 per il codice originale

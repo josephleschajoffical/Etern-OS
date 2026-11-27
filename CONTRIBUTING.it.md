@@ -59,5 +59,5 @@ in seguito.
 
 ## Licenza dei contributi
 
-I contributi sono rilasciati con la **licenza BSD a 2 clausole**, come
+I contributi sono rilasciati con la **GNU General Public License v3.0 o successiva**, come
 il resto del progetto.

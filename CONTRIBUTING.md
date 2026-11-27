@@ -59,5 +59,5 @@ reopened later.
 
 ## License of contributions
 
-Contributions are licensed under the **BSD 2-Clause License**, like
+Contributions are licensed under the **GNU General Public License v3.0 or later**, like
 the rest of the project.

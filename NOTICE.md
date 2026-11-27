@@ -3,7 +3,9 @@
 ## Project license
 
 Original code and documentation in this repository (scripts, configuration,
-documentation) are licensed under the BSD 2-Clause License (see `LICENSE`).
+documentation) are licensed under the GNU General Public License v3.0 or later (see `LICENSE`).
+
+Copyright (C) 2026 The Etern Security OS Authors.
 
 ## Third-party software
 

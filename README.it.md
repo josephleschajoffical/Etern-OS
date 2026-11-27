@@ -41,7 +41,7 @@ Cosa è coperto e cosa no è in [`docs/HARDENING.md`](docs/HARDENING.md) (in ing
 | `scripts` | `build-etern-iso.sh`, lo script che costruisce l'ISO. |
 | `tests` | `check.sh`, controlli rapidi sul repository. |
 | `tools` | Script di supporto, es. `verify-iso.sh`. |
-| `LICENSE` | Licenza BSD a 2 clausole. |
+| `LICENSE` | Licenza GNU GPL v3. |
 | `NOTICE.md` | Software di terzi, marchi e grafica. |
 
 ## Provare l'immagine
@@ -67,6 +67,5 @@ Vedi [`docs/BUILD.md`](docs/BUILD.md) e [`docs/ARCHITECTURE.md`](docs/ARCHITECTU
 
 ## Licenza
 
-Il codice originale e la documentazione di questo repository sono con licenza BSD a 2 clausole
-([`LICENSE`](LICENSE)). Debian e gli altri software inclusi mantengono le loro licenze,
-compresa la GPL: vedi [`NOTICE.md`](NOTICE.md).
+Il codice originale e la documentazione di questo repository sono con licenza GNU GPL v3 o successiva
+([`LICENSE`](LICENSE)). Debian e gli altri software inclusi mantengono le loro licenze: vedi [`NOTICE.md`](NOTICE.md).

@@ -41,7 +41,7 @@ See [`docs/HARDENING.md`](docs/HARDENING.md) for exactly what is and is not cove
 | `scripts` | `build-etern-iso.sh`, the ISO builder. |
 | `tests` | `check.sh`, quick checks on the repository. |
 | `tools` | Support scripts, e.g. `verify-iso.sh`. |
-| `LICENSE` | BSD 2-Clause license. |
+| `LICENSE` | GNU GPL v3 license. |
 | `NOTICE.md` | Third-party software, trademarks and branding. |
 
 ## Trying the image
@@ -67,6 +67,6 @@ See [`docs/BUILD.md`](docs/BUILD.md) and [`docs/ARCHITECTURE.md`](docs/ARCHITECT
 
 ## License
 
-The original code and documentation of this repository are under the BSD 2-Clause
-license ([`LICENSE`](LICENSE)). Debian and the other included software keep their own
-licenses, including the GPL: see [`NOTICE.md`](NOTICE.md).
+The original code and documentation of this repository are under the GNU GPL v3 or
+later ([`LICENSE`](LICENSE)). Debian and the other included software keep their own
+licenses: see [`NOTICE.md`](NOTICE.md).

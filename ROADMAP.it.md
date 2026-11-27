@@ -4,7 +4,7 @@ Una voce è spuntata solo quando è fatta e verificata. [English](ROADMAP.md)
 
 ## Fase 0 – Fondamenta
 - [x] Nome, logo, scritta, sfondi 4K, icona e animazione di avvio
-- [x] Licenza (BSD-2-Clause) per il codice originale
+- [x] Licenza (GNU GPL v3) per il codice originale
 - [x] Base: Debian 13 "trixie", amd64
 - [x] Desktop: XFCE
 
